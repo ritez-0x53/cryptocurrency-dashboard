@@ -1,0 +1,12 @@
+#root {
+    max-width: 1440px;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.hero-container {
+    background: url(/bg.png);
+    background-size: cover;
+    overflow: hidden;
+    padding-inline: 3rem;
+}
